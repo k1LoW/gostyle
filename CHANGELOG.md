@@ -1,5 +1,12 @@
 # Changelog
 
+## [v0.26.3](https://github.com/k1LoW/gostyle/compare/v0.26.2...v0.26.3) - 2027-01-02
+
+### Other Changes
+- chore(deps): bump golang.org/x/text from 0.23.0 to 0.39.0 by @dependabot[bot] in https://github.com/k1LoW/gostyle/pull/198
+- chore(deps): bump the dependencies group across 1 directory with 5 updates by @dependabot[bot] in https://github.com/k1LoW/gostyle/pull/197
+- chore(deps): bump the dependencies group across 1 directory with 2 updates by @dependabot[bot] in https://github.com/k1LoW/gostyle/pull/195
+
 ## [v0.26.2](https://github.com/k1LoW/gostyle/compare/v0.26.1...v0.26.2) - 2026-10-09
 
 ### Fix bug 🐛
